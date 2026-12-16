@@ -67,7 +67,7 @@ def retry(fn, tries=3):
     for i in range(tries):
         try:
 
-            
+
             return fn()
         except Exception as e:
             if i == tries - 1:
@@ -146,7 +146,7 @@ def summarise(w):
     peak = lambda key: max((x for x in h[key] if x is not None), default=0)
     vis = [x for x in h["visibility"] if x is not None]
     return {
-        "Temperature": f"{c['temperature_2m']} °C (feels {c['apparent_temperature']} °C)",
+        "Temperature": f"{c['temperature_2m']} Â°C (feels {c['apparent_temperature']} Â°C)",
         "Humidity": f"{c['relative_humidity_2m']} %",
         "Rain now": f"{c['precipitation']} mm",
         "Wind": f"{c['wind_speed_10m']} km/h",
